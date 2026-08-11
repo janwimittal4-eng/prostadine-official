@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prostadine-d6ca7.web.app/sitemap.xml
