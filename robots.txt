@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prostadine--janwimittal4.replit.app/sitemap.xml
+Sitemap: https://prostadine-official.vercel.app/sitemap.xml
